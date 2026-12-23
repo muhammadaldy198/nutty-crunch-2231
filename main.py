@@ -1,6 +1,6 @@
 import os
 
-# One hero, one texture, one bite: dukkah, nutty crunch, warm jammy yolk.
+# Hero+texture+bite: dukkah, nutty crunch, warm jammy yolk.
 TEXT = (
     "Toast 1 tablespoon dukkah in butter 30 seconds, crack in one "
     "egg, cover 2 minutes: nutty spice crunch under a jammy yolk, "
